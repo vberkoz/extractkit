@@ -7,13 +7,14 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
-  padding: 0;
+  gap: 20px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid var(--line);
 }
 
 .layout {
   display: grid;
-  gap: 40px;
+  gap: 56px;
 }
 
 .section-grid,
@@ -67,13 +68,13 @@
 }
 
 .tabs {
-  padding: 6px 8px;
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  background: #ffffff;
+  padding: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  background: transparent;
   display: flex;
   flex-wrap: wrap;
-  gap: 6px;
+  gap: 20px;
 }
 
 .result-header {

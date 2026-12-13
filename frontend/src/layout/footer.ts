@@ -8,6 +8,7 @@ export function renderFooter(route: AppRoute): string {
         <a href="/#demo">Demo</a>
         <a href="/#use-cases">Use cases</a>
         <a href="/stats" ${route === "stats" ? 'aria-current="page"' : ""}>Stats</a>
+        <a href="https://vberkoz.com/">vberkoz.com</a>
       </nav>
     </footer>
   `;

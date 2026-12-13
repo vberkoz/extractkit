@@ -1,28 +1,31 @@
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
+  gap: 9px;
+  color: var(--text);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   text-decoration: none;
 }
 
 .brand-mark {
-  width: 7px;
-  height: 7px;
-  border-radius: 999px;
-  background: #93c5fd;
-  box-shadow: none;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #6aa9ff;
+  box-shadow: 0 0 0 4px rgba(106, 169, 255, 0.16);
 }
 
 .topnav {
   display: flex;
   flex-wrap: wrap;
-  gap: 14px;
+  gap: 20px;
   color: var(--muted);
-  font-size: 0.78rem;
+  font-size: 0.82rem;
+  font-weight: 600;
 }
 
 .topnav a {
@@ -106,6 +109,7 @@
 .price-tier {
   margin: 0;
   color: #64748b;
+  font-family: var(--font-mono);
   text-transform: uppercase;
   letter-spacing: 0.14em;
   font-size: 0.65rem;
@@ -114,7 +118,7 @@
 
 .panel {
   border: 1px solid var(--line);
-  border-radius: 14px;
+  border-radius: 16px;
   background: var(--panel);
   box-shadow: var(--shadow);
   backdrop-filter: none;
@@ -126,7 +130,7 @@
 .code-panel,
 .info-card,
 .pricing-panel {
-  padding: 18px;
+  padding: 24px;
 }
 
 .panel-dark {
@@ -196,9 +200,9 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 34px;
-  padding: 0 12px;
-  border-radius: 10px;
+  min-height: 42px;
+  padding: 0 16px;
+  border-radius: 11px;
   border: 1px solid var(--line);
   background: #ffffff;
   color: var(--text);
@@ -208,8 +212,8 @@
     background-color 160ms ease,
     transform 160ms ease;
   text-decoration: none;
-  font-size: 0.85rem;
-  font-weight: 600;
+  font-size: 0.86rem;
+  font-weight: 700;
 }
 
 .button:hover,
@@ -221,8 +225,8 @@
 }
 
 .button-primary {
-  background: #111827;
-  border-color: #111827;
+  background: var(--accent);
+  border-color: var(--accent);
   color: #ffffff;
 }
 
